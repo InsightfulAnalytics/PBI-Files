@@ -6,11 +6,11 @@
 
 ### The `.pbix` files behind my Power BI tips on LinkedIn
 
-Twenty-four working reports. Every one has the data baked in, so you can open it, click into any visual, and see exactly how the trick is wired up.
+Twenty-nine working reports. Every one has the data baked in, so you can open it, click into any visual, and see exactly how the trick is wired up.
 
 <br>
 
-[![pbix files](https://img.shields.io/badge/.pbix%20files-24-F2C811?style=for-the-badge&logo=powerbi&logoColor=1a1a1a)](#the-files) [![Core visuals](https://img.shields.io/badge/built%20with-core%20visuals-005F73?style=for-the-badge)](#the-files) [![Follow on LinkedIn](https://img.shields.io/badge/Follow-Tim%20Osborn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osborntim/) [![Stars](https://img.shields.io/github/stars/InsightfulAnalytics/PBI-Files?style=for-the-badge&color=0A9396)](https://github.com/InsightfulAnalytics/PBI-Files/stargazers)
+[![pbix files](https://img.shields.io/badge/.pbix%20files-29-F2C811?style=for-the-badge&logo=powerbi&logoColor=1a1a1a)](#the-files) [![Core visuals](https://img.shields.io/badge/built%20with-core%20visuals-005F73?style=for-the-badge)](#the-files) [![Follow on LinkedIn](https://img.shields.io/badge/Follow-Tim%20Osborn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osborntim/) [![Stars](https://img.shields.io/github/stars/InsightfulAnalytics/PBI-Files?style=for-the-badge&color=0A9396)](https://github.com/InsightfulAnalytics/PBI-Files/stargazers)
 
 </div>
 
@@ -33,35 +33,44 @@ If one of these saves you an afternoon, a star costs you nothing and helps other
 <tr>
 <td align="center"><a href="#slicer-tooltip"><img src="assets/thumbs/slicer-tooltip.png" width="300"><br><b>A tooltip for a slicer</b></a></td>
 <td align="center"><a href="#chart-table"><img src="assets/thumbs/chart-table.png" width="300"><br><b>A data table that's a chart</b></a></td>
-<td align="center"><a href="#error-bars-for-column-chart-data-labels"><img src="assets/thumbs/error-bars-for-column-chart-data-labels.png" width="300"><br><b>Error bars as label headroom</b></a></td>
+<td align="center"><a href="#accent-bar-card"><img src="assets/thumbs/accent-bar-card.png" width="300"><br><b>Accent bars as traffic lights</b></a></td>
 </tr>
 <tr>
+<td align="center"><a href="#theme-icons"><img src="assets/thumbs/theme-icons.png" width="300"><br><b>Your own icons in the theme</b></a></td>
+<td align="center"><a href="#slicer-filter"><img src="assets/thumbs/slicer-filter.png" width="300"><br><b>A slicer that skips empty items</b></a></td>
+<td align="center"><a href="#label-detail"><img src="assets/thumbs/label-detail.png" width="300"><br><b>A change line under each label</b></a></td>
+</tr>
+<tr>
+<td align="center"><a href="#kpi-sentence"><img src="assets/thumbs/kpi-sentence.png" width="300"><br><b>A KPI as one sentence</b></a></td>
+<td align="center"><a href="#error-bars-for-column-chart-data-labels"><img src="assets/thumbs/error-bars-for-column-chart-data-labels.png" width="300"><br><b>Error bars as label headroom</b></a></td>
 <td align="center"><a href="#data-labels-above-the-x-axis"><img src="assets/thumbs/data-labels-above-x-axis.png" width="300"><br><b>Data labels above the x axis</b></a></td>
+</tr>
+<tr>
 <td align="center"><a href="#dynamic-format-strings"><img src="assets/thumbs/dynamic-format-strings.png" width="300"><br><b>Dynamic format strings</b></a></td>
 <td align="center"><a href="#visual-calculations-for-y-axis-max"><img src="assets/thumbs/visual-calculations-for-y-axis-max.png" width="300"><br><b>Visual calcs set the axis max</b></a></td>
+<td align="center"><a href="#slope-chart"><img src="assets/thumbs/slope-chart.png" width="300"><br><b>Slope chart from a line chart</b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#slope-chart"><img src="assets/thumbs/slope-chart.png" width="300"><br><b>Slope chart from a line chart</b></a></td>
 <td align="center"><a href="#strip-plot"><img src="assets/thumbs/strip-plot.png" width="300"><br><b>Strip and jittered strip plots</b></a></td>
 <td align="center"><a href="#3-service-profit-analysis"><img src="assets/thumbs/3-service-profit-analysis.png" width="300"><br><b>Lollipop chart, no lollipop visual</b></a></td>
+<td align="center"><a href="#distribution-by-customer-segment"><img src="assets/thumbs/distribution-by-customer-segment-stacked-columns.png" width="300"><br><b>Ribbons on a stacked column</b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#distribution-by-customer-segment"><img src="assets/thumbs/distribution-by-customer-segment-stacked-columns.png" width="300"><br><b>Ribbons on a stacked column</b></a></td>
 <td align="center"><a href="#testing-ribbon-chart"><img src="assets/thumbs/testing-ribbon-chart.png" width="300"><br><b>Ribbons on 100% stacked</b></a></td>
 <td align="center"><a href="#transparent-chart-switching"><img src="assets/thumbs/transparent-chart-switching.png" width="300"><br><b>Chart switching, no bookmarks</b></a></td>
+<td align="center"><a href="#transparent-text"><img src="assets/thumbs/transparent-text.png" width="300"><br><b>A banner that hides itself</b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#transparent-text"><img src="assets/thumbs/transparent-text.png" width="300"><br><b>A banner that hides itself</b></a></td>
 <td align="center"><a href="#variance-highlights-stacked-bar-chart"><img src="assets/thumbs/variance-highlights-stacked-bar-chart.png" width="300"><br><b>Variance as the tip of a bar</b></a></td>
 <td align="center"><a href="#8-line-chart-with-selection-highlight"><img src="assets/thumbs/8-line-chart-with-selection-highlight.png" width="300"><br><b>Highlight one line in a crowd</b></a></td>
+<td align="center"><a href="#y-axis-ratio"><img src="assets/thumbs/y-axis-ratio.png" width="300"><br><b>Scatter chart ratio line</b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#y-axis-ratio"><img src="assets/thumbs/y-axis-ratio.png" width="300"><br><b>Scatter chart ratio line</b></a></td>
 <td align="center"><a href="#health-dataset"><img src="assets/thumbs/health-dataset.png" width="300"><br><b>A faked variance band</b></a></td>
 <td align="center"><a href="#half-blank-lines-pl"><img src="assets/thumbs/half-blank-lines-p-and-l.png" width="300"><br><b>Half height rows in a matrix</b></a></td>
+<td align="center"><a href="#sales--budget"><img src="assets/thumbs/sales-and-budget.png" width="300"><br><b>Monthly budget, daily grain</b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#sales--budget"><img src="assets/thumbs/sales-and-budget.png" width="300"><br><b>Monthly budget, daily grain</b></a></td>
 <td align="center"><a href="#release-gantt"><img src="assets/thumbs/release-gantt.png" width="300"><br><b>The native Gantt chart</b></a></td>
 <td align="center"><a href="#card-trend-charts"><img src="assets/thumbs/card-trend-charts.png" width="300"><br><b>Trend charts inside the card</b></a></td>
 </tr>
@@ -84,6 +93,7 @@ One dependency worth knowing about: **3 Service Profit Analysis** uses the Chicl
 ## The files
 
 - [Five tricks with core visuals](#five-tricks-with-core-visuals)
+- [Five more tricks with core visuals](#five-more-tricks-with-core-visuals)
 - [New core visuals](#new-core-visuals)
 - [Data labels that behave](#data-labels-that-behave)
 - [Chart types the core visuals were never meant to make](#chart-types-the-core-visuals-were-never-meant-to-make)
@@ -154,6 +164,70 @@ The grid of numbers under the column chart is a second chart. A stacked column c
 Columns at 90% transparency with a matching border make each block look like a cell. Edit interactions from the chart to the table are off, or a click squashes the blocks.
 
 [Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/Chart%20Table.pbix) &nbsp;·&nbsp; 1 page, 6 visuals
+
+<br>
+
+## Five more tricks with core visuals
+
+Five more formatting tricks on the same made-up outdoor gear retailer, one file each, in the new look the free files use from here on.
+
+### Accent Bar Card
+
+<img src="assets/screenshots/accent-bar-card.png" alt="Four KPI cards for Sales, Units, Margin % and Sales vs target, each with a coloured bar down its left edge: blue for Sales, up 4.1%, grey for Units and Margin %, which barely moved, and red for Sales vs target, 3.0% under. A column chart of sales by month against last year sits below" width="900">
+
+The new card's accent bar, coloured tile by tile from a measure, so a row of KPIs works as traffic lights. Turn on the **Accent bar** under Cards (left, width 6), pick one measure in the Series dropdown at the top of the Format pane, and point the bar's colour at a colour measure with fx and Field value. Then repeat for each tile. The measure returns blue when the change on last year is up, red when it's down, and grey inside a dead band of 2% either way, so a 0.3% wobble doesn't paint a tile red.
+
+The headers follow the category buttons: the label text runs off a header measure, so a tile reads "Sales · Climbing" when Climbing is picked. Colour on its own isn't enough, so each tile also shows an arrow and the change in its reference label, coloured by the same measure.
+
+[Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/Accent%20Bar%20Card.pbix) &nbsp;·&nbsp; 1 page, 7 visuals
+
+<br>
+
+### Theme Icons
+
+<img src="assets/screenshots/theme-icons.png" alt="A matrix of products grouped by category with Sales, Sales LY, vs LY, Margin % and Margin vs LY columns, where every vs LY and Margin vs LY value has a round icon beside it: a blue up arrow, a grey flat bar or a red down arrow" width="900">
+
+Your own icons in the conditional formatting list. A theme JSON can carry an `icons` block, and every icon in it turns up in the matrix's icon rules (**Icons** under Cell elements, fx, Rules) right next to Power BI's own sets. These are three 64 px PNGs in the report's colours (up, flat and down), each turned into base64 and added to the theme as a data URL.
+
+The vs LY column takes the blue up icon above +2%, red down below -2% and grey in between; Margin vs LY is in points, with the grey band at 0.5. The theme and its three icons are inside the file. The icons live in the theme, so they leave with it: apply a different theme later and check your icon columns.
+
+[Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/Theme%20Icons.pbix) &nbsp;·&nbsp; 1 page, 5 visuals
+
+<br>
+
+### Slicer Filter
+
+<img src="assets/screenshots/slicer-filter.png" alt="Two product list slicers side by side: Before lists 26 products, six of them with no 2025 sales, and After lists only the 20 that sold something. A column chart of sales by month for 2025 is on the right" width="900">
+
+A slicer lists every value in the column whether or not there's data behind it, so picking a product that sold nothing blanks the page. Select the slicer, drag Sales into **Filters on this visual** in the Filters pane, and show items when the value is greater than 0. The After slicer drops from 26 products to the 20 that sold something in 2025, and the list changes with the year.
+
+With more than one fact table, filter on a `Has Data` measure instead, which returns 1 when the item has sales or a target. The filter belongs to that one slicer, so copy it to every slicer that needs it.
+
+[Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/Slicer%20Filter.pbix) &nbsp;·&nbsp; 1 page, 7 visuals
+
+<br>
+
+### Label Detail
+
+<img src="assets/screenshots/label-detail.png" alt="A column chart of sales by month for 2025, each column labelled with its value and, on a second line, an arrow and the change on last year: blue for the months that grew, red for February, April and June" width="900">
+
+Data labels can carry a second line, and you can colour it by measure. Turn on **Detail** in the data labels, give it an arrow measure for its data, and set its colour with fx and Field value on a colour measure, blue up and red down. Each column then shows its sales and its change on last year, with the labels at Outside end.
+
+Both measures round the change to 0.1% first, so the colour never disagrees with the arrow: a change of -0.04% shows as 0.0%, not a red arrow next to a zero. Two lines need more headroom, so the value axis maximum is a measure too, the tallest month times 1.18.
+
+[Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/Label%20Detail.pbix) &nbsp;·&nbsp; 1 page, 6 visuals
+
+<br>
+
+### KPI Sentence
+
+<img src="assets/screenshots/kpi-sentence.png" alt="Three KPI tiles for Sales, Units and Margin %, above the same three KPIs as one-line sentences such as Sales $8.61M vs LY $8.27M with a blue up arrow and 4.1%. A column chart of sales by month against last year fills the room the sentences saved" width="900">
+
+The new card can read like a sentence: "Sales $8.61M vs LY $8.27M ▲ 4.1%", all on one line. Turn the callout value and the label off, add a reference label, and set its layout to the **Sentence** style, position Right. The title, value and detail each run off a text measure, and the detail's colour runs off a colour measure. The three KPIs go from 136 px of page to 56, and the chart below gets the room back.
+
+The colour is blue above +2%, red below -2% and grey in between, so Units (-0.5%) and Margin (+0.1 pts) stay grey. The whole sentence is text now, so the card can't auto-scale its numbers: the K and the M are on you, in the `FORMAT`.
+
+[Download](https://github.com/InsightfulAnalytics/PBI-Files/raw/main/KPI%20Sentence.pbix) &nbsp;·&nbsp; 1 page, 9 visuals
 
 <br>
 
@@ -434,6 +508,7 @@ The follow up post makes the case for doing the transformation upstream instead,
 |---|---|:--:|:--:|:--:|
 | [3 Service Profit Analysis](3%20Service%20Profit%20Analysis.pbix) | Lollipop chart from a zero width line plus error bar stems | 3 | 21 | none |
 | [8 Line Chart With Selection Highlight](8%20Line%20Chart%20With%20Selection%20Highlight.pbix) | Field parameter swaps a duplicate measure over its dimmed twin | 2 | 5 | [2025-03-30](https://www.linkedin.com/feed/update/urn:li:activity:7311948014573522944) |
+| [Accent Bar Card](Accent%20Bar%20Card.pbix) | New card accent bar coloured per tile by a measure, with a dead band | 1 | 7 | coming soon |
 | [Card Trend Charts](Card%20Trend%20Charts.pbix) | Trend axis draws a line, column, bar or map chart inside the card | 1 | 16 | [2026-11-19](https://binexus.net/blog/power-bi-card-trend-charts/) |
 | [Chart Table](Chart%20Table.pbix) | A stacked column chart under the chart acts as its data table | 1 | 6 | coming soon |
 | [Data Labels Above X Axis](Data%20Labels%20Above%20X%20Axis.pbix) | Negative visual calcs park every label above the axis | 1 | 3 | [2025-10-09](https://www.linkedin.com/feed/update/urn:li:activity:7381908321672318976) |
@@ -442,15 +517,19 @@ The follow up post makes the case for doing the transformation upstream instead,
 | [Error bars for column chart data labels](Error%20bars%20for%20column%20chart%20data%20labels.pbix) | Invisible error bar reserves headroom for two line labels | 1 | 4 | [2025-11-14](https://www.linkedin.com/feed/update/urn:li:activity:7394984274246000642) |
 | [Half Blank Lines P&L](Half%20Blank%20Lines%20P%26L.pbix) | Space format string renders half height separator rows | 2 | 1 | [2025-09-09](https://www.linkedin.com/feed/update/urn:li:activity:7371080971565060096) |
 | [Health Dataset](Health%20Dataset.pbix) | Error bar shading fakes an actual versus last year band | 4 | 14 | [2024-09-13](https://www.linkedin.com/feed/update/urn:li:activity:7240321843184689152) |
+| [KPI Sentence](KPI%20Sentence.pbix) | New card reference labels in Sentence style, callout off | 1 | 9 | coming soon |
+| [Label Detail](Label%20Detail.pbix) | Data label Detail line with an arrow measure and a colour measure | 1 | 6 | coming soon |
 | [Number and Bar](Number%20and%20Bar.pbix) | Duplicate measure with Show bar only puts a bar beside the number | 1 | 2 | coming soon |
 | [Pill Badge Card](Pill%20Badge%20Card.pbix) | New card reference labels on a tinted, measure coloured pill | 1 | 7 | coming soon |
 | [Release Gantt](Release%20Gantt.pbix) | Native Gantt chart: one row per phase, milestones from a blank end | 4 | 16 | [2026-10-21](https://binexus.net/blog/power-bi-gantt-chart/) |
 | [Sales & Budget](Sales%20%26%20Budget.pbix) | Monthly budget allocated to daily grain, with a speed test | 4 | 13 | [2024-10-05](https://www.linkedin.com/feed/update/urn:li:activity:7248319287663206404) |
+| [Slicer Filter](Slicer%20Filter.pbix) | Sales > 0 in the slicer's own visual filter hides items with no data | 1 | 7 | coming soon |
 | [Slicer Legend](Slicer%20Legend.pbix) | Button slicer coloured by one measure doubles as the legend | 1 | 3 | coming soon |
 | [Slicer Tooltip](Slicer%20Tooltip.pbix) | Report page tooltip shows the names a list slicer cuts off | 2 | 6 | coming soon |
 | [Slope Chart](Slope%20Chart.pbix) | RANK visual calculation on an inverted line chart | 3 | 13 | [2025-06-09](https://www.linkedin.com/feed/update/urn:li:activity:7337734334793007104) |
 | [Strip plot](Strip%20plot.pbix) | Constant visual calc collapses a scatter chart into a strip | 3 | 8 | [2025-07-17](https://www.linkedin.com/feed/update/urn:li:activity:7351448134960496641) |
 | [Testing Ribbon Chart](Testing%20Ribbon%20Chart.pbix) | Ribbon bands kept on a 100% stacked column chart | 1 | 2 | [2025-04-16](https://www.linkedin.com/feed/update/urn:li:activity:7318159543660699648) |
+| [Theme Icons](Theme%20Icons.pbix) | Three PNG icons in the theme file, used by matrix icon rules | 1 | 5 | coming soon |
 | [Transparent Chart Switching](Transparent%20Chart%20Switching.pbix) | Transparent colour measures switch charts without bookmarks | 2 | 7 | [2025-06-07](https://www.linkedin.com/feed/update/urn:li:activity:7336924062843027456) |
 | [Transparent Text](Transparent%20Text.pbix) | Measure driven fill hides and shows a warning banner | 1 | 4 | [2025-11-13](https://www.linkedin.com/feed/update/urn:li:activity:7394621519190028289) |
 | [Variance Highlights Stacked Bar Chart](Variance%20Highlights%20Stacked%20Bar%20Chart.pbix) | Three segment stack turns the bar tip into the variance | 4 | 9 | [2025-05-08](https://www.linkedin.com/feed/update/urn:li:activity:7326008724538429442) |
@@ -461,7 +540,7 @@ The follow up post makes the case for doing the transformation upstream instead,
 
 ## Notes
 
-**Format.** Fifteen of these are classic `.pbix` files. Nine, *Error bars for column chart data labels*, *Transparent Text*, *Release Gantt*, *Card Trend Charts* and the five tricks with core visuals, were saved from a newer Desktop build and carry the enhanced report format inside, so their report definitions are readable JSON if you unzip them.
+**Format.** Fifteen of these are classic `.pbix` files. Fourteen, *Error bars for column chart data labels*, *Transparent Text*, *Release Gantt*, *Card Trend Charts* and the ten tricks with core visuals, were saved from a newer Desktop build and carry the enhanced report format inside, so their report definitions are readable JSON if you unzip them.
 
 **Themes.** Most files use a theme built with the BIBB.PRO theme generator, or one of my "2025 Projects" palettes. *Testing Ribbon Chart* is the one that runs on the stock Power BI theme, and *Card Trend Charts* uses my BI Nexus theme.
 
